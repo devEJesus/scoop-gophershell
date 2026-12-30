@@ -1,10 +1,10 @@
 {
-    "version": "0.16.0",
+    "version": "0.17.0",
     "description": "SSH client with tabbed terminals, saved sessions and a files panel",
     "homepage": "https://gophershell.edgardev.pt",
     "license": "MIT",
-    "url": "https://github.com/devEJesus/gophershell/releases/download/v0.16.0/gophershell-v0.16.0-windows-amd64.zip",
-    "hash": "bb3cfbc2e14bafeff0f4562b641fe8d32a81b43aa2aa97ed43c3031a9b68283e",
+    "url": "https://github.com/devEJesus/gophershell/releases/download/v0.17.0/gophershell-v0.17.0-windows-amd64.zip",
+    "hash": "66ac4b362dc1159778be2eb0ddd4ee37600933bc7cca9e8d19a0c11d309f69d4",
     "bin": "gophershell.exe",
     "shortcuts": [
         [
